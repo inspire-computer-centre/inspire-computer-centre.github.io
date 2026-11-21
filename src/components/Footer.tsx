@@ -57,8 +57,8 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCourse }) => {
             </p>
 
             <div className="pt-2 flex items-center space-x-3">
-              <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-[#F47721] text-white">
-                <Sparkles className="w-3 h-3 mr-1" /> Admissions Open
+              <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-[#F47721] text-white tracking-wider uppercase">
+                <Sparkles className="w-3 h-3 mr-1" /> ADMISSIONS OPEN
               </span>
               <span className="text-xs text-slate-400 flex items-center">
                 <Building2 className="w-3.5 h-3.5 mr-1 text-[#F47721]" /> Bhalki – 585328
@@ -171,7 +171,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCourse }) => {
         {/* Bottom Bar: Copyright */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4">
           <div>
-            © {new Date().getFullYear()} Inspire Computer Training Centre. All rights reserved.
+            © Inspire Computer Training Centre. All rights reserved.
           </div>
 
           <div className="flex items-center space-x-1 text-slate-400">

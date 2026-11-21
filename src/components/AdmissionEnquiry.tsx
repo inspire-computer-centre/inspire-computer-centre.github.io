@@ -62,7 +62,7 @@ export const AdmissionEnquiry: React.FC<AdmissionEnquiryProps> = ({ initialCours
 👤 *Student Name:* ${studentName.trim()}
 📱 *Contact Number:* +91 ${cleanMobile}
 📚 *Interested Course:* ${selectedCourse}
-💬 *Message/Query:* ${message.trim() ? message.trim() : 'I would like to know batch timings, syllabus, and admission details.'}
+💬 *Message/Query:* ${message.trim() ? message.trim() : 'I would like to know course syllabus and admission details.'}
 ---------------------------------------
 📍 *Centre:* Opposite Govt Hospital, Bhalki (Karnataka - 585328)`;
 
@@ -113,7 +113,7 @@ export const AdmissionEnquiry: React.FC<AdmissionEnquiryProps> = ({ initialCours
                   <div className="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
                     ✓
                   </div>
-                  <span>Morning, afternoon & evening batch options available</span>
+                  <span>Flexible schedule options available for all learners</span>
                 </div>
                 <div className="flex items-center space-x-3">
                   <div className="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
@@ -261,13 +261,13 @@ export const AdmissionEnquiry: React.FC<AdmissionEnquiryProps> = ({ initialCours
                   {/* Message (Optional) */}
                   <div>
                     <label className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
-                      Any Specific Message or Batch Timing Preference (Optional)
+                      Any Specific Message or Course Preference (Optional)
                     </label>
                     <textarea
                       rows={3}
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
-                      placeholder="e.g. Interested in morning batch or weekend classes..."
+                      placeholder="e.g. Interested in typing and Tally courses..."
                       className="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:border-[#071B49] focus:ring-[#071B49]/20 resize-none"
                     />
                   </div>

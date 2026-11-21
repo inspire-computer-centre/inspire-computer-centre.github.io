@@ -14,7 +14,7 @@ Built with React 18, Vite, TypeScript, and Tailwind CSS.
 - **Contact Number:** +91 9845556207
 - **WhatsApp Support:** +91 9845556207
 - **Tagline:** *Learn Today, Lead Tomorrow.*
-- **Current Status:** Admissions Open
+- **Current Status:** ADMISSIONS OPEN
 
 ---
 
@@ -144,7 +144,7 @@ Setting up a Google Business Profile ensures the institute appears on Google Map
    - PIN Code: **585328**
 6. Phone Number: **+91 9845556207**.
 7. Website Link: Enter the live website URL.
-8. Operating Hours: Monday to Saturday (7:30 AM – 8:00 PM).
+8. Contact Number: **+91 9845556207**.
 9. Verification: Complete the verification process (typically via SMS or video verification as required by Google).
 10. Photos: Upload clear photos of the computer laboratory, entrance banner, workstations, and reception desk.
 

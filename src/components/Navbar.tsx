@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Phone, MessageCircle, Menu, X, Sparkles, MapPin, Clock } from 'lucide-react';
+import { Phone, MessageCircle, Menu, X, Sparkles, MapPin } from 'lucide-react';
 
 interface NavbarProps {
   onOpenEnquiryModal?: (courseName?: string) => void;
@@ -69,14 +69,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiryModal }) => {
       <div className="bg-[#071B49] text-white text-xs sm:text-sm py-2 px-4 border-b border-white/10">
         <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center space-x-3 text-slate-200">
-            <span className="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-semibold bg-[#F47721] text-white animate-pulse">
-              <Sparkles className="w-3 h-3 mr-1" /> Admissions Open
+            <span className="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-semibold bg-[#F47721] text-white animate-pulse tracking-wide uppercase">
+              <Sparkles className="w-3 h-3 mr-1" /> ADMISSIONS OPEN
             </span>
-            <span className="hidden md:inline-flex items-center">
+            <span className="hidden sm:inline-flex items-center">
               <MapPin className="w-3.5 h-3.5 mr-1 text-[#F47721]" /> Govt Hospital Opposite, Bhalki
-            </span>
-            <span className="hidden lg:inline-flex items-center text-slate-300">
-              <Clock className="w-3.5 h-3.5 mr-1 text-[#F47721]" /> Mon - Sat: 7:30 AM - 8:00 PM
             </span>
           </div>
 

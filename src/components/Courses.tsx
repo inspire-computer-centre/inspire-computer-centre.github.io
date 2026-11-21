@@ -72,7 +72,7 @@ export const Courses: React.FC<CoursesProps> = ({ onSelectCourseForEnquiry }) =>
         <div className="text-center max-w-3xl mx-auto mb-12 space-y-4">
           <div className="inline-flex items-center space-x-2 text-xs font-extrabold uppercase tracking-widest text-[#F47721] bg-orange-50 px-3 py-1 rounded-full border border-orange-200">
             <Sparkles className="w-3.5 h-3.5 mr-1" />
-            <span>Admissions Open for All Batches</span>
+            <span>ADMISSIONS OPEN</span>
           </div>
 
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#071B49] tracking-tight">
@@ -86,7 +86,7 @@ export const Courses: React.FC<CoursesProps> = ({ onSelectCourseForEnquiry }) =>
           {/* Transparent Notice Note */}
           <div className="inline-flex items-center gap-1.5 text-xs text-slate-500 bg-white px-3 py-1.5 rounded-lg border border-slate-200">
             <HelpCircle className="w-3.5 h-3.5 text-slate-400 shrink-0" />
-            <span>Please contact institute office or submit an enquiry for batch timings and customized syllabus schedules.</span>
+            <span>Please contact institute office or submit an enquiry for course details and syllabus schedules.</span>
           </div>
         </div>
 
@@ -176,7 +176,7 @@ export const Courses: React.FC<CoursesProps> = ({ onSelectCourseForEnquiry }) =>
         <div className="mt-14 bg-gradient-to-r from-[#071B49] to-[#0A2566] text-white rounded-2xl p-6 sm:p-8 shadow-card flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="space-y-2 text-center md:text-left">
             <h4 className="text-xl sm:text-2xl font-bold text-white">
-              Looking for a custom combination or fast-track batch?
+              Looking for course details or custom training combinations?
             </h4>
             <p className="text-sm text-slate-300 max-w-xl">
               Visit Inspire Computer Training Centre opposite Government Hospital, Bhalki or talk directly to our admission counsellors on WhatsApp.
@@ -185,7 +185,7 @@ export const Courses: React.FC<CoursesProps> = ({ onSelectCourseForEnquiry }) =>
 
           <div className="flex flex-col sm:flex-row gap-3 w-full md:w-auto shrink-0">
             <a
-              href="https://wa.me/919845556207?text=Hello%20Inspire%20Computer%20Training%20Centre,%20I%20want%20to%20enquire%20about%20course%20batches"
+              href="https://wa.me/919845556207?text=Hello%20Inspire%20Computer%20Training%20Centre,%20I%20want%20to%20enquire%20about%20courses"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center px-6 py-3 rounded-xl text-sm font-bold text-white bg-[#F47721] hover:bg-[#D95F0B] shadow-md transition-all text-center"

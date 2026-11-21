@@ -3,7 +3,6 @@ import {
   MapPin, 
   Phone, 
   MessageCircle, 
-  Clock, 
   Navigation, 
   Building2, 
   ShieldCheck,
@@ -89,18 +88,6 @@ export const ContactUs: React.FC<ContactUsProps> = ({ onOpenEnquiry }) => {
                   </div>
                 </div>
 
-                {/* Lab & Office Hours */}
-                <div className="flex items-start space-x-3 text-slate-700">
-                  <Clock className="w-5 h-5 text-[#F47721] shrink-0 mt-0.5" />
-                  <div>
-                    <span className="font-bold text-slate-900 block">Training & Office Hours:</span>
-                    <p className="text-slate-600 text-xs mt-0.5">
-                      Monday to Saturday: 7:30 AM – 8:00 PM <br />
-                      Sunday: Special Practice / Batch Sessions (Inquire for timings)
-                    </p>
-                  </div>
-                </div>
-
               </div>
 
               {/* Action Buttons */}
@@ -141,7 +128,7 @@ export const ContactUs: React.FC<ContactUsProps> = ({ onOpenEnquiry }) => {
             <div className="bg-gradient-to-r from-[#F47721] to-[#E0610D] text-white rounded-2xl p-6 shadow-md flex items-center justify-between gap-4">
               <div>
                 <h4 className="text-base font-bold">Ready to enroll?</h4>
-                <p className="text-xs text-white/90 mt-0.5">Admissions Open for current batches.</p>
+                <p className="text-xs text-white/90 mt-0.5 font-bold tracking-wider uppercase">ADMISSIONS OPEN</p>
               </div>
               <button
                 type="button"

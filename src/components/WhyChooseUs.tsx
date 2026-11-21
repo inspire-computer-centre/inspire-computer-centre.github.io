@@ -77,13 +77,13 @@ export const WhyChooseUs: React.FC = () => {
           <div className="rounded-2xl p-6 sm:p-8 bg-gradient-to-br from-[#F47721] to-[#D95F0B] text-white shadow-xl flex flex-col justify-between">
             <div className="space-y-3">
               <span className="inline-block px-2.5 py-1 rounded bg-black/20 text-xs font-bold uppercase tracking-wider">
-                Admissions Open
+                ADMISSIONS OPEN
               </span>
               <h3 className="text-xl font-extrabold text-white">
                 Start Your Computer Training Today
               </h3>
               <p className="text-sm text-white/90 leading-relaxed">
-                Flexible batch timings available for students, working individuals, and competitive examination candidates.
+                Comprehensive practical training available for students, working individuals, and competitive examination candidates.
               </p>
             </div>
 

@@ -21,9 +21,9 @@ export const Hero: React.FC<HeroProps> = ({ onExploreCourses, onEnquire }) => {
             
             {/* Trust & Admissions Open Badge */}
             <div className="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2">
-              <span className="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-[#071B49] text-white shadow-sm">
+              <span className="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-[#071B49] text-white shadow-sm tracking-wide uppercase">
                 <Sparkles className="w-4 h-4 mr-1.5 text-[#F47721] animate-pulse" />
-                Admissions Open 2026-2027
+                ADMISSIONS OPEN
               </span>
               <span className="inline-flex items-center px-3 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-orange-50 text-[#F47721] border border-orange-200">
                 <ShieldCheck className="w-3.5 h-3.5 mr-1 text-[#F47721]" />

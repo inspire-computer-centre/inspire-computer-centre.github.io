@@ -135,7 +135,7 @@ export const Gallery: React.FC = () => {
                   onClick={() => setActiveModalItem(null)}
                   className="inline-flex items-center px-4 py-2.5 rounded-lg text-xs font-bold text-white bg-[#F47721] hover:bg-[#D95F0B] shadow-md transition-all shrink-0"
                 >
-                  <Sparkles className="w-3.5 h-3.5 mr-1.5" /> Enquire for Batch
+                  <Sparkles className="w-3.5 h-3.5 mr-1.5" /> Enquire for Admission
                 </a>
               </div>
             </div>
