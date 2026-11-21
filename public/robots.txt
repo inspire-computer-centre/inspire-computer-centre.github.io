@@ -1,0 +1,6 @@
+# Inspire Computer Training Centre - Bhalki
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://inspirecomputercentre.com/sitemap.xml
