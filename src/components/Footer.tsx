@@ -34,9 +34,12 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCourse }) => {
           {/* Col 1: Institute Branding */}
           <div className="lg:col-span-4 space-y-4">
             <div className="flex items-center space-x-3">
-              <div className="w-10 h-10 rounded-xl bg-[#071B49] border border-[#F47721] flex items-center justify-center text-white">
-                <span className="text-xl font-black text-[#F47721]">I</span>
-                <span className="text-xl font-black text-white">C</span>
+              <div className="h-10 w-14 rounded-xl bg-black p-1 border border-white/20 flex items-center justify-center shadow-md overflow-hidden">
+                <img
+                  src={`${import.meta.env.BASE_URL}images/inspire-logo.jpg`}
+                  alt="Inspire Computer Training Centre Official Logo"
+                  className="w-full h-full object-contain"
+                />
               </div>
               <div>
                 <span className="text-xl font-extrabold tracking-tight text-white block">

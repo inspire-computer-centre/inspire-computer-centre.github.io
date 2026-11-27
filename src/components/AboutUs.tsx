@@ -26,7 +26,7 @@ export const AboutUs: React.FC = () => {
             <div className="relative">
               <div className="relative rounded-2xl overflow-hidden shadow-card border-4 border-white">
                 <img
-                  src="/images/classroom-faculty.jpg"
+                  src={`${import.meta.env.BASE_URL}images/classroom-faculty.jpg`}
                   alt="Faculty delivering computer practical instruction at Inspire Computer Training Centre Bhalki"
                   className="w-full h-80 sm:h-96 object-cover"
                 />

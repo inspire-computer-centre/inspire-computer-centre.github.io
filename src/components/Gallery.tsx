@@ -12,6 +12,12 @@ export const Gallery: React.FC = () => {
     ? GALLERY_DATA
     : GALLERY_DATA.filter(item => item.category === selectedCategory);
 
+  const resolveUrl = (path: string) => {
+    if (path.startsWith('http://') || path.startsWith('https://')) return path;
+    const cleanPath = path.startsWith('/') ? path.slice(1) : path;
+    return `${import.meta.env.BASE_URL}${cleanPath}`;
+  };
+
   return (
     <section id="gallery" className="py-16 lg:py-24 bg-slate-50 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -63,7 +69,7 @@ export const Gallery: React.FC = () => {
               className="group relative rounded-2xl overflow-hidden bg-slate-900 aspect-[4/3] cursor-pointer shadow-soft hover:shadow-card-hover border border-slate-200 transition-all duration-300 transform hover:-translate-y-1"
             >
               <img
-                src={item.imageUrl}
+                src={resolveUrl(item.imageUrl)}
                 alt={item.altText}
                 loading="lazy"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
@@ -111,7 +117,7 @@ export const Gallery: React.FC = () => {
 
               <div className="max-h-[75vh] overflow-hidden flex items-center justify-center bg-black">
                 <img
-                  src={activeModalItem.imageUrl}
+                  src={resolveUrl(activeModalItem.imageUrl)}
                   alt={activeModalItem.altText}
                   className="max-h-[75vh] w-auto max-w-full object-contain"
                 />

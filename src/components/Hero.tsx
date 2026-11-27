@@ -138,7 +138,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreCourses, onEnquire }) => {
                 {/* Main Image Container */}
                 <div className="relative rounded-xl overflow-hidden bg-slate-900 aspect-[4/3] sm:aspect-[16/11]">
                   <img
-                    src="/images/lab-students.jpg"
+                    src={`${import.meta.env.BASE_URL}images/lab-students.jpg`}
                     alt="Computer training laboratory and practical workstation at Inspire Computer Training Centre Bhalki"
                     className="w-full h-full object-cover object-center transform hover:scale-105 transition-transform duration-700"
                     loading="eager"

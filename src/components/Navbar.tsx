@@ -109,11 +109,12 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiryModal }) => {
           <div className="flex items-center justify-between">
             {/* Institute Logo & Brand Title */}
             <a href="#home" className="flex items-center space-x-3 group" onClick={(e) => handleNavClick(e, '#home')}>
-              <div className="w-11 h-11 rounded-xl bg-[#071B49] flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
-                <div className="relative">
-                  <span className="text-2xl font-black tracking-tighter text-[#F47721]">I</span>
-                  <span className="text-2xl font-black tracking-tighter text-white">C</span>
-                </div>
+              <div className="h-11 w-14 sm:w-16 rounded-xl bg-black p-1 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform overflow-hidden border border-slate-800">
+                <img
+                  src={`${import.meta.env.BASE_URL}images/inspire-logo.jpg`}
+                  alt="Inspire Computer Training Centre Official Logo"
+                  className="w-full h-full object-contain"
+                />
               </div>
               <div className="flex flex-col">
                 <div className="flex items-center space-x-1.5">
