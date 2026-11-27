@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 
 # Sitemaps
-Sitemap: https://inspirecomputercentre.com/sitemap.xml
+Sitemap: https://jyoti-pomde.github.io/inspire-computer-centre/sitemap.xml

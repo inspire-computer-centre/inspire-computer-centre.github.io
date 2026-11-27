@@ -114,7 +114,7 @@ To maximize local discovery for students and parents searching for computer clas
 
 ### Step 1: Google Search Console Verification
 1. Open [Google Search Console](https://search.google.com/search-console).
-2. Choose **URL Prefix** or **Domain** and enter the final live website domain (e.g. `https://inspirecomputercentre.com`).
+2. Choose **URL Prefix** and enter your live website URL (`https://jyoti-pomde.github.io/inspire-computer-centre/`).
 3. Select verification method:
    - **HTML Tag Method (Recommended):** Copy the meta tag provided by Google (e.g. `<meta name="google-site-verification" content="..." />`) and paste it into the `<head>` of `index.html`.
    - **DNS TXT Record:** Add the verification TXT record to your domain's DNS manager.
@@ -154,7 +154,7 @@ Setting up a Google Business Profile ensures the institute appears on Google Map
 
 To replace placeholder gallery images with actual photographs of the institute:
 1. Save your photos in the `public/images/` directory (e.g., `lab-1.jpg`, `typing-desk.jpg`).
-2. Update the image paths in [src/data/galleryData.ts](file:///c:/Users/Amar/OneDrive/Desktop/demo/inspire-computer-centre/src/data/galleryData.ts).
+2. Update the image paths in [src/data/galleryData.ts](src/data/galleryData.ts).
 
 ---
 
