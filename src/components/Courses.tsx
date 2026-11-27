@@ -86,7 +86,7 @@ export const Courses: React.FC<CoursesProps> = ({ onSelectCourseForEnquiry }) =>
           {/* Transparent Notice Note */}
           <div className="inline-flex items-center gap-1.5 text-xs text-slate-500 bg-white px-3 py-1.5 rounded-lg border border-slate-200">
             <HelpCircle className="w-3.5 h-3.5 text-slate-400 shrink-0" />
-            <span>Please contact institute office or submit an enquiry for course details and syllabus schedules.</span>
+            <span>Please contact institute office or submit an enquiry for course details and syllabus.</span>
           </div>
         </div>
 

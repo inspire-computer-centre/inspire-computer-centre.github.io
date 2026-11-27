@@ -26,8 +26,8 @@ export const AboutUs: React.FC = () => {
             <div className="relative">
               <div className="relative rounded-2xl overflow-hidden shadow-card border-4 border-white">
                 <img
-                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80"
-                  alt="Students learning practical computer skills in classroom at Inspire Computer Training Centre Bhalki"
+                  src="/images/classroom-faculty.jpg"
+                  alt="Faculty delivering computer practical instruction at Inspire Computer Training Centre Bhalki"
                   className="w-full h-80 sm:h-96 object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#071B49]/90 via-transparent to-transparent" />

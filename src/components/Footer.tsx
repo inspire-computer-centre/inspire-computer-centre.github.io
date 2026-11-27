@@ -121,9 +121,14 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCourse }) => {
 
               <div className="flex items-center space-x-2">
                 <Phone className="w-4 h-4 text-[#F47721] shrink-0" />
-                <a href="tel:9845556207" className="hover:text-white font-bold">
-                  +91 9845556207
-                </a>
+                <div>
+                  <a href="tel:9845556207" className="hover:text-white font-bold block">
+                    +91 9845556207
+                  </a>
+                  <span className="text-[10px] text-slate-400 block">
+                    Helpline: 8123965258 / 7676702995
+                  </span>
+                </div>
               </div>
 
               <div className="flex items-center space-x-2">

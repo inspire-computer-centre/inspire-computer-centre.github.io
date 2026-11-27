@@ -113,7 +113,7 @@ export const AdmissionEnquiry: React.FC<AdmissionEnquiryProps> = ({ initialCours
                   <div className="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
                     ✓
                   </div>
-                  <span>Flexible schedule options available for all learners</span>
+                  <span>Individual desktop systems & practical training for all learners</span>
                 </div>
                 <div className="flex items-center space-x-3">
                   <div className="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">

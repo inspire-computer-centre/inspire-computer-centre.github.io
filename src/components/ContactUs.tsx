@@ -81,10 +81,13 @@ export const ContactUs: React.FC<ContactUsProps> = ({ onOpenEnquiry }) => {
                     <span className="font-bold text-slate-900 block">Phone & WhatsApp:</span>
                     <a 
                       href="tel:9845556207" 
-                      className="text-[#071B49] font-bold text-base hover:text-[#F47721] transition-colors"
+                      className="text-[#071B49] font-bold text-base hover:text-[#F47721] transition-colors block"
                     >
                       +91 9845556207
                     </a>
+                    <span className="text-xs text-slate-500 mt-0.5 block">
+                      Helpline: 8123965258 / 7676702995
+                    </span>
                   </div>
                 </div>
 

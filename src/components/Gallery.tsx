@@ -31,8 +31,8 @@ export const Gallery: React.FC = () => {
             Take a look inside our computer laboratory, typing workstations, and interactive training environment at Bhalki.
           </p>
 
-          <p className="text-xs text-slate-400 italic">
-            *Representative training environment imagery. You are welcome to visit our lab opposite Government Hospital, Bhalki in person.
+          <p className="text-xs text-slate-500 font-medium">
+            *Actual institute campus and computer laboratory at Inspire Computer Training Centre, opposite Government Hospital, Bhalki.
           </p>
         </div>
 

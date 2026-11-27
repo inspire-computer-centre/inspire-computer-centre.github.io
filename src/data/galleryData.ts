@@ -8,45 +8,38 @@ export interface GalleryItem {
 
 export const GALLERY_DATA: GalleryItem[] = [
   {
-    id: 'lab-workstations',
-    title: 'Modern Computer Lab Setup',
+    id: 'lab-students',
+    title: 'Computer Lab & Student Workstations',
     category: 'Computer Lab',
-    imageUrl: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1000&q=80',
-    altText: 'Modern computer lab with students learning on desktop workstations at Inspire Computer Training Centre Bhalki'
+    imageUrl: '/images/lab-students.jpg',
+    altText: 'Students practicing on desktop workstations in the Inspire Computer Training Centre lab in Bhalki'
   },
   {
-    id: 'typing-desktops',
-    title: 'Individual Desktop Workstations',
-    category: 'Desktop Workstations',
-    imageUrl: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=80',
-    altText: 'Dedicated desktop PC setups for typing and software training'
-  },
-  {
-    id: 'practical-session',
-    title: 'Hands-on Practical Training Session',
-    category: 'Training Environment',
-    imageUrl: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80',
-    altText: 'Interactive student learning session in computer classroom'
-  },
-  {
-    id: 'theory-room',
-    title: 'Lecture & Concept Classroom',
+    id: 'classroom-faculty',
+    title: 'Classroom Training by Experienced Faculty',
     category: 'Classroom',
-    imageUrl: 'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1000&q=80',
-    altText: 'Classroom space for computer fundamentals and commerce coaching'
+    imageUrl: '/images/classroom-faculty.jpg',
+    altText: 'Interactive computer theory and practical classroom session led by faculty at Inspire Computer Training Centre'
   },
   {
-    id: 'lab-overview',
-    title: 'Student Training Computers',
-    category: 'Computer Lab',
-    imageUrl: 'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=80',
-    altText: 'Classroom workstations configured for practical exercises'
+    id: 'institute-reception',
+    title: 'Admission Desk & Reception',
+    category: 'Training Environment',
+    imageUrl: '/images/institute-reception.jpg',
+    altText: 'Official counselling and reception area at Inspire Computer Training Centre Bhalki'
   },
   {
-    id: 'keyboard-lab',
-    title: 'Typing & Data Entry Stations',
+    id: 'institute-exterior',
+    title: 'Institute Campus & Entrance',
+    category: 'Training Environment',
+    imageUrl: '/images/institute-exterior.jpg',
+    altText: 'Exterior view of Inspire Computer Training Centre opposite Government Hospital in Bhalki'
+  },
+  {
+    id: 'typing-session',
+    title: 'Typing & Practical Lab Training',
     category: 'Desktop Workstations',
-    imageUrl: 'https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1000&q=80',
-    altText: 'Ergonomic typing stations for English and Kannada Nudi speed practice'
+    imageUrl: '/images/typing-session.jpg',
+    altText: 'Students undergoing hands-on typing and computer software practice at dedicated desktop stations'
   }
 ];
