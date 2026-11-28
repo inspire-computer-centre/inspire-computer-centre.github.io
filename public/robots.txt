@@ -4,3 +4,4 @@ Allow: /
 
 # Sitemaps
 Sitemap: https://inspire-computer-centre.github.io/sitemap.xml
+Sitemap: https://inspire-computer-centre.github.io/sitemap.txt
