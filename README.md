@@ -114,7 +114,7 @@ To maximize local discovery for students and parents searching for computer clas
 
 ### Step 1: Google Search Console Verification
 1. Open [Google Search Console](https://search.google.com/search-console).
-2. Choose **URL Prefix** and enter your live website URL (`https://jyoti-pomde.github.io/inspire-computer-centre/`).
+2. Choose **URL Prefix** and enter your live website URL (`https://inspire-computer-centre.github.io/`).
 3. Select verification method:
    - **HTML Tag Method (Recommended):** Copy the meta tag provided by Google (e.g. `<meta name="google-site-verification" content="..." />`) and paste it into the `<head>` of `index.html`.
    - **DNS TXT Record:** Add the verification TXT record to your domain's DNS manager.
